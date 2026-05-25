@@ -1,6 +1,4 @@
----
-thumbnail: https://cdnn.ikyyxd.my.id/storage/fce00c4876e28be99fda15c32d40edc7.jpeg?preview=true
----
+![thumbnail](https://cdnn.ikyyxd.my.id/storage/fce00c4876e28be99fda15c32d40edc7.jpeg?preview=true)
 
 # Getting API ID and API Hash for Telegram Bot
 
