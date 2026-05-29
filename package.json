@@ -3,6 +3,12 @@
   "version": "2.0.0",
   "description": "Telegram Userbot",
   "main": "index.js",
+  "keywords": [
+    "userbot",
+    "telegram",
+    "ubot",
+    "seraphim"
+  ],
   "scripts": {
     "start": "node index.js"
   },
